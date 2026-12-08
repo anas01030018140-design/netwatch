@@ -3,7 +3,7 @@
 Live traffic graph, per-app / per-host / per-protocol / per-country breakdown, usage stats,
 LAN scanner, simple firewall and alerts. A root collector service records traffic from boot
 into SQLite; the PySide6 window only reads it. Countries come from an offline GeoIP database.
-
+![NetWatch Screenshot](pasted%20file.png)
 ## Install
 
 | Distro                              | How                                                         |
